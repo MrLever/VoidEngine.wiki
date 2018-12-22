@@ -5,6 +5,7 @@
 
 ## What went poorly
 Smart pointers for c structs
+Not commiting frequently enough
 
 ***
 
