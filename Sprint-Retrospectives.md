@@ -1,11 +1,15 @@
 # Sprint 2: Lumpsucker
+Participants: 
+* Nic
+* Ben
+* Luke?
 ## Summary
 
 ## What went well
 
 ## What went poorly
 Smart pointers for c structs
-Not commiting frequently enough
+GLFW callback fiasco
 
 ***
 
