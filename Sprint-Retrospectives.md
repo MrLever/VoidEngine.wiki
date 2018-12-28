@@ -5,12 +5,16 @@ Participants:
 * Luke?
 ## Summary
 
+
 ## What went well
 
 ## What went poorly
 Smart pointers for c structs
+
 GLFW callback fiasco
 
+## Interesting points
+Extending the std namespace https://en.cppreference.com/w/cpp/language/extending_std
 ***
 
 # Sprint 1: Dugong
