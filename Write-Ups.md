@@ -1,7 +1,13 @@
 # Table of Contents
-1. The Input System
+1. The Message Bus
+2. The Input System
 
 ***
+## The Message Bus
+
+### How Does It Work
+
+---
 
 ## The Input Manager
 
