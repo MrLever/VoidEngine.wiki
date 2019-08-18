@@ -1,3 +1,20 @@
+# Devlog 2 (8/18/19)
+Sprint 4 (Cygni) concluded this week. It ran two extra weeks over it's intended end date because I did not plan for time spent moving into a new apartment. 
+
+The major focus of this sprint was the configuration system. The major engine systems (Input, Audio, and Rendering) now have access to:
+* The game's active resource manager
+* The game's active threadpool/job submission system
+* Facilities for loading configuration files from main memory.
+
+These major systems now inherit from an interface called "Configurable". The configurable interface makes it easy the implementing class to configure itself, and for owning systems to swap configuration files at runtime.
+
+The next sprint is focused on bringing the gameplay framework online and finishing the input system. The work slated addresses basic definitions for Entities, Player Controllers, and the game's notion of space and time.
+
+It's gonna be rough.
+Nic
+
+***
+
 # Devlog 1 (7/16/19)
 Yesterday was the end of the first organized sprint for SuperVoid, Makemake. The goal for the sprint was to build some foundational utilities of the Void engine.
 
