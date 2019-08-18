@@ -11,6 +11,7 @@ These major systems now inherit from an interface called "Configurable". The con
 The next sprint is focused on bringing the gameplay framework online and finishing the input system. The work slated addresses basic definitions for Entities, Player Controllers, and the game's notion of space and time.
 
 It's gonna be rough.
+
 Nic
 
 ***
