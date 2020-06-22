@@ -15,6 +15,7 @@ For each level of protection, the classes members should be organized from top t
 * Member variables are camelCase, preceded by **m_** or **s_** depending on whether they are static or not.
   * ex. m_Asteroids
 * Non-member Static variables are Pascal Case, preceded by s_ 
+* Non-member variables are camelCase
 
 # Const Correctness
 Mark variables as const aggressively. It clearly documents and enforces mutability of data at runtime.
