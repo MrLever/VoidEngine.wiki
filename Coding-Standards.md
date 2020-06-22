@@ -12,7 +12,7 @@ For each level of protection, the classes members should be organized from top t
   * ex. AsteroidEmitter
 * Function Names are Pascal Case
   * ex. EmitAsteroids(args..)
-* Member variables are camelCase, preceded by **m_** or **s_** depending on whether they are static or not.
+* Member variables are Pascal Case, preceded by **s_** or **m_** depending on whether they are static or not.
   * ex. m_Asteroids
 * Non-member Static variables are Pascal Case, preceded by s_ 
 * Non-member variables are camelCase
