@@ -17,4 +17,4 @@ For each level of protection, the classes members should be organized from top t
 * Non-member Static variables are Pascal Case, preceded by s_ 
 
 # Const Correctness
-For the love of god, use const when things are const. It documents and enforces the nature of variable mutability
+Mark variables as const aggressively. It clearly documents and enforces mutability of data at runtime.
